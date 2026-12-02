@@ -69,12 +69,13 @@ no getting past logins or paywalls, and page content treated as data rather than
 
 ## Tools
 
-The MCP server at `https://mcp.usestring.ai?login` provides eight tools.
+The MCP server at `https://mcp.usestring.ai?login` provides nine tools.
 
 | Tool | What it does |
 | --- | --- |
 | `web_access_search` | Searches the web and returns ranked results with titles, URLs and snippets. Read-only. |
 | `web_access_fetch` | Reads one public URL and returns it as Markdown, the page's raw body, or a JSON envelope with the status and headers. Read-only. |
+| `web_access_interact` | Opens a page, clicks, types, scrolls or waits as the user asks, then reads the result. Prompts before it runs. |
 | `web_access_sitemap_quote` | Quotes a crawl of one site: estimated pages and cost. Crawls nothing and costs nothing. |
 | `web_access_sitemap_start` | Starts a quoted crawl after the user approves the quote. |
 | `web_access_sitemap_status` | Reports a crawl's progress, and lists its URLs once it finishes. Read-only. |
